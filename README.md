@@ -103,6 +103,13 @@ The `flash` output will produce a flash script that runs `picotool`.
 
 Note that `nix develop` will drop you into a devshell.
 
+## Software compatible with DirtyJTAG
+
+ * [UrJTAG](docs/urjtag-dirtyjtag.md): support added in 2017.10
+ * [openFPGAloader](docs/openfpgaloader-dirtyjtag.md): support added in v0.1
+ * [flashrom](https://www.flashrom.org): support added in [1.3](https://www.flashrom.org/Flashrom/1.3)
+ * [OpenOCD](https://openocd.org): supported in [external fork](https://github.com/phdussud/openocd-devkits)
+
 ## JTAG Usage
 
 Once the board is running `pico-dirtyJtag` and connected to your host you will see a new USB device
